@@ -1,0 +1,4 @@
+com.rancho.assistant.test.app-androidTest-0 C:\Users\Desarrollo\Desktop\proyectos\2025 tecnico\gpt\260825-1715\app\build\generated\res\resValues\androidTest\debug
+com.rancho.assistant.test.app-mergeDebugAndroidTestResources-1 C:\Users\Desarrollo\Desktop\proyectos\2025 tecnico\gpt\260825-1715\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.rancho.assistant.test.app-mergeDebugAndroidTestResources-2 C:\Users\Desarrollo\Desktop\proyectos\2025 tecnico\gpt\260825-1715\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.rancho.assistant.test.app-debugAndroidTest-3 C:\Users\Desarrollo\Desktop\proyectos\2025 tecnico\gpt\260825-1715\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

@@ -1,0 +1,8 @@
+R_DEF: Internal format may change without notice
+local
+id btnMic
+id tvHeard
+id tvOutput
+id tvStatus
+layout activity_main
+string app_name

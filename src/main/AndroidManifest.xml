@@ -1,0 +1,31 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.rancho.assistant">
+
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+
+
+<application
+android:allowBackup="true"
+android:label="@string/app_name"
+android:supportsRtl="true"
+android:theme="@style/Theme.Material3.DayNight.NoActionBar">
+
+<activity
+    android:name=".MainActivity"
+    android:exported="true">   <!-- 🔧 REQUERIDO en targetSdk 31+ -->
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity>
+
+    <receiver
+        android:name=".reminders.ReminderReceiver"
+        android:exported="false" />
+</application>
+</manifest>
+
