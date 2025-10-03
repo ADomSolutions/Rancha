@@ -48,6 +48,7 @@ La idea es integrar la **voz del Asistente de Google** con la **inteligencia de 
    ```bash
    git clone https://github.com/tuusuario/asistente-kotlin.git
    cd asistente-kotlin
+   
 ▶️ Uso
 
 Abrir la app.
@@ -68,7 +69,9 @@ Decir un comando:
 
 "Enviá un correo  a [Contacto]" → prepara correo y cpmpleta los campos.
 
+
 🚧 Próximos pasos
+
 
  Acceso al calendario con creación de eventos.
 
